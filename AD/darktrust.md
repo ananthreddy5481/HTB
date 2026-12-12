@@ -53,6 +53,12 @@ https://github.com/cleverg0d/NemesIIS-CVE-2026-142748/tree/main
 
 <img width="494" height="123" alt="Screenshot 2026-12-12 at 11 52 11" src="https://github.com/user-attachments/assets/f9dc95bb-5fd3-420f-98e7-0861dced3f61" />
 
-user :: sec_web
+user :: svc_web
 
+in /svc_web/Desktop/user.txt 
+
+## User flag ::
+```
+fc5fe39506801086d51a4d2e3c51a564
+```
 
