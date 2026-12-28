@@ -25,8 +25,7 @@ https://medium.com/@prajpatil29/active-directory-enumeration-with-powerview-23fa
 <img width="1469" height="538" alt="Screenshot 2026-12-26 at 22 10 54" src="https://github.com/user-attachments/assets/6a456462-0686-475f-8699-252a75582f74" />
 
 
-### SQLService - MYpassword123#
-
+### SQLService - <img width="955" height="272" alt="Screenshot 2026-12-28 at 16 45 37" src="https://github.com/user-attachments/assets/8e298520-3a76-4d26-b92f-71419c5c7128" />
 <img width="688" height="777" alt="Screenshot 2026-12-26 at 22 18 19" src="https://github.com/user-attachments/assets/cb54af8a-bdd0-4b62-9e16-7830a0dfd39b" />
 
 
@@ -51,4 +50,21 @@ https://medium.com/@shaamill1021/enumeration-using-bloodhound-sharphound-ac4de0c
 - Crack offline: The attacker takes the extracted ticket off the network and runs dictionary or brute-force guesses (often using Hashcat mode 13100 or John the Ripper).
 
 
-   
+## impacket-Secrectdump
+
+```
+secretsdump.py CONTROLLER/SQLService:MYpassword123#@10.48.164.173
+```
+
+<img width="864" height="196" alt="Screenshot 2026-12-28 at 16 50 04" src="https://github.com/user-attachments/assets/779069c3-84e6-4688-96d0-dd70cc3fc62c" />
+
+Machine2:1106:aad3b435b51404eeaad3b435b51404ee:**c39f2beb3d2ec06a62cb887fb391dee0**
+
+Accountname : RID : LM hash : NTLM hash
+
+NTLM hash - hash of the original password which is used by the windows AD architecture to communicate and authenticate that user.
+pass the hash - we can directly use this NTLM hash. dont need to get the original password.
+
+## Golden Ticket attack 
+
+
