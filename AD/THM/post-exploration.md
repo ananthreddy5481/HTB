@@ -67,4 +67,5 @@ pass the hash - we can directly use this NTLM hash. dont need to get the origina
 
 ## Golden Ticket attack 
 
-
+https://medium.com/@Devtutorialss/golden-ticket-91760cd0329d
+https://medium.com/@paritoshblogs/golden-and-silver-ticket-attacks-a-practical-explainer-for-defenders-48f318f21e42
